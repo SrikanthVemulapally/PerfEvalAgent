@@ -1,0 +1,24 @@
+// Barrel export file for components
+export { default as DashboardHeader } from './DashboardHeader';
+export { default as EmptyState } from './EmptyState';
+export { default as ImportModal } from './ImportModal';
+export { default as SettingsModal } from './SettingsModal';
+export { default as FilterSidebar } from './FilterSidebar';
+export { default as FiltersBar } from './FiltersBar';
+export { default as EnhancedSummaryCards } from './EnhancedSummaryCards';
+export { default as SummaryCards } from './SummaryCards';
+export { default as EngineerBubbleChart } from './EngineerBubbleChart';
+export { default as TeamHeatmap } from './TeamHeatmap';
+export { default as EngineerTable } from './EngineerTable';
+export { default as ReleaseSummaryPanel } from './ReleaseSummaryPanel';
+export { default as UploadSection } from './UploadSection';
+export { default as TabNavigation } from './TabNavigation';
+export { default as ProjectProgressDashboard } from './ProjectProgressDashboard.tsx';
+export { default as PerformanceReviewDashboard } from './PerformanceReviewDashboard.tsx';
+export { default as TeamPerformanceDashboard } from './TeamPerformanceDashboard';
+export { default as TeamPerformanceDashboardGrid } from './TeamPerformanceDashboardGrid';
+export { default as SprintStoriesChart } from './SprintStoriesChart';
+export { default as TeamHierarchyChart } from './TeamHierarchyChart';
+export { default as TeamContributionTreemap } from './TeamContributionTreemap';
+export { default as HallOfFame } from './HallOfFame';
+export { default as LoginPage } from './LoginPage';
